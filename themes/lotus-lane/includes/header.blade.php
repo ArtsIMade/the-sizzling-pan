@@ -11,6 +11,14 @@
         font-size: 0.875rem; line-height: 1.4; text-align: center; padding: 6px 12px; }
 </style>
 @endif
+<style>
+    .page-section:has(.menu-list) {
+        background-image:
+            radial-gradient(circle at 10px 10px, rgba(148, 63, 50, 0.16) 0 2px, transparent 2.5px),
+            radial-gradient(circle at 30px 30px, transparent 0 3px, rgba(148, 63, 50, 0.13) 3.5px 4.5px, transparent 5px);
+        background-size: 40px 40px;
+    }
+</style>
 <nav class="navbar navbar-light navbar-top navbar-expand-md py-sm-2 py-md-0">
     <div class="container">
         <a class="navbar-brand" href="{{ page_url('home') }}">
