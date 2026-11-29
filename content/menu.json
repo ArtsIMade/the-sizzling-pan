@@ -1,8 +1,8 @@
 {
   "restaurant": {
-    "name": "Lotus Lane Kitchen",
+    "name": "The Sizzling Pan",
     "tagline": "Vietnamese street food, made fresh every day",
-    "description": "A neighborhood Vietnamese kitchen. Slow-simmered phở, crispy bánh mì and fresh herbs in every bowl.",
+    "description": "We make authentic Japanese dishes with an open kitchen.",
     "email": "hello@lotuslane.test",
     "telephone": "+1 555 0142",
     "address": {
@@ -12,7 +12,7 @@
       "country": "US"
     },
     "currency": "USD",
-    "primary_color": "#2E7D5B",
+    "primary_color": "#943F32",
     "demo": true,
     "hero_image": "images/hero.jpg"
   },
@@ -21,12 +21,10 @@
       "name": "Starters",
       "items": [
         {
-          "slug": "crispy-spring-rolls",
-          "name": "Crispy Spring Rolls (Chả giò)",
-          "description": "Golden pork and vegetable rolls with lettuce, herbs and nước chấm dipping sauce.",
-          "price": 7.5,
-          "image": "images/crispy-spring-rolls.jpg",
-          "alt": "Crispy Spring Rolls (Chả giò): golden pork and vegetable rolls with lettuce, herbs and nước chấm dipping sauce"
+          "slug": "gyoza",
+          "name": "Gyoza",
+          "description": "Pan-fried dumplings, ground pork, cabbage, garlic, ginger, chives, sesame oil, soy-vinegar dipping sauce.",
+          "price": 8
         },
         {
           "slug": "fresh-summer-rolls",
@@ -66,12 +64,10 @@
           "alt": "Seafood Phở: shrimp and squid in a clear broth with rice noodles and fresh herbs"
         },
         {
-          "slug": "lemongrass-beef-vermicelli",
-          "name": "Lemongrass Beef Vermicelli",
-          "description": "Grilled lemongrass beef over cool vermicelli, herbs, pickles and peanuts.",
-          "price": 15.0,
-          "image": "images/lemongrass-beef-vermicelli.jpg",
-          "alt": "Lemongrass Beef Vermicelli: grilled lemongrass beef over cool vermicelli, herbs, pickles and peanuts"
+          "slug": "yakisoba",
+          "name": "Yakisoba",
+          "description": "Stir-fried wheat noodles, pork, cabbage, carrots, onions, pickled red ginger, sweet-savory yakisoba sauce.",
+          "price": 12
         },
         {
           "slug": "shrimp-vermicelli-salad",
@@ -87,12 +83,10 @@
       "name": "Rice & Bánh mì",
       "items": [
         {
-          "slug": "broken-rice-plate",
-          "name": "Broken Rice Plate (Cơm tấm)",
-          "description": "Grilled pork chop over broken rice with pickles, egg and scallion oil.",
-          "price": 15.0,
-          "image": "images/broken-rice-plate.jpg",
-          "alt": "Broken Rice Plate (Cơm tấm): grilled pork chop over broken rice with pickles, egg and scallion oil"
+          "slug": "okonomiyaki",
+          "name": "Okonomiyaki",
+          "description": "Savory cabbage pancake, batter, eggs, pork belly or seafood, okonomiyaki sauce, Kewpie mayo, bonito flakes, seaweed powder (aonori).",
+          "price": 13
         },
         {
           "slug": "classic-banh-mi",
